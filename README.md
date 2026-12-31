@@ -76,3 +76,30 @@ The logs in logs/ are test data from simulate.sh, run only on my own lab.
 
 ### Demo recording
 LINK_HERE
+
+## Task 5: Detection kit
+### Setup
+Needs Python 3 and Git. No extra packages.
+
+    git clone https://github.com/Shahzaib12-ui/smilecare-task3.git
+    cd smilecare-task3
+
+### Usage
+    python3 kit.py logs/attack_auth.log logs/attack_access.log
+It prints each alert, then a summary (sample logs: 8 alerts).
+
+### Tests
+    python3 -m unittest -v
+
+### Sample data
+The logs in logs/ are test data from simulate.sh, run only on my own lab.
+
+### Limits
+- Checks saved log files, not live traffic. It does not block anything.
+- Brute-force needs 5 failures from one IP within 60 seconds, so slow attacks are missed.
+- A user's first login in the file is treated as normal.
+- Web rules match a short list of patterns only.
+- Syslog dates without a year are read as 2026.
+
+### Demo recording
+LINK_HERE
