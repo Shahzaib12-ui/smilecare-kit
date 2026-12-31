@@ -54,8 +54,8 @@ I attacked my own lab to check that the detection rules work on real logs, not o
 ### Setup
 Needs Python 3 and Git. No extra packages.
 
-    git clone https://github.com/Shahzaib12-ui/smilecare-task3.git
-    cd smilecare-task3
+    git clone https://github.com/Shahzaib12-ui/smilecare-kit.git
+    cd smilecare-kit
 
 ### Usage
     python3 kit.py logs/attack_auth.log logs/attack_access.log
@@ -81,8 +81,8 @@ LINK_HERE
 ### Setup
 Needs Python 3 and Git. No extra packages.
 
-    git clone https://github.com/Shahzaib12-ui/smilecare-task3.git
-    cd smilecare-task3
+    git clone https://github.com/Shahzaib12-ui/smilecare-kit.git
+    cd smilecare-kit
 
 ### Usage
     python3 kit.py logs/attack_auth.log logs/attack_access.log
