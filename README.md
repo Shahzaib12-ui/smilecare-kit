@@ -102,4 +102,4 @@ The logs in logs/ are test data from simulate.sh, run only on my own lab.
 - Syslog dates without a year are read as 2026.
 
 ### Demo recording
-LINK_HERE
+https://youtu.be/ro1ah7pY6Pc
